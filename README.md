@@ -25,14 +25,6 @@ Ne télécharge pas « Source code » : ce n'est pas le jeu.
 
 [![yeu installation mac](https://img.youtube.com/vi/5OfSPI6uJkI/hqdefault.jpg)](https://youtu.be/5OfSPI6uJkI)
 
-## Installer sur Windows
-
-Tutoriel vidéo : [yeu installation windows](https://youtu.be/MOY01pqXiAU)
-
-1. Clic droit sur le zip, puis « Extraire tout », sur le Bureau.
-2. Ouvre YeuSimulator.exe.
-3. Si Windows affiche « Windows a protégé votre ordinateur » : clique sur « Informations complémentaires », puis sur « Exécuter quand même ». Ce message apparaît parce que le jeu n'a pas de signature payante.
-
 ## Installer sur Mac
 
 Tutoriel vidéo : [yeu installation mac](https://youtu.be/5OfSPI6uJkI)
