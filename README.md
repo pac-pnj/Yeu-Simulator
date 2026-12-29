@@ -25,14 +25,6 @@ Ne télécharge pas « Source code » : ce n'est pas le jeu.
 
 [![yeu installation mac](https://img.youtube.com/vi/5OfSPI6uJkI/hqdefault.jpg)](https://youtu.be/5OfSPI6uJkI)
 
-## Installer sur Mac
-
-Tutoriel vidéo : [yeu installation mac](https://youtu.be/5OfSPI6uJkI)
-
-1. Ouvre le zip et glisse l'application dans Applications.
-2. Ouvre-la une première fois : macOS la bloque, c'est normal, elle n'est pas signée par Apple. Clique sur « Terminé ».
-3. Va dans Réglages Système > Confidentialité et sécurité, descends, puis clique sur « Ouvrir quand même ».
-
 Les versions Mac n'ont pas encore été essayées sur un vrai Mac. Si ça marche, ou pas, chez toi : contact@delta-co.fr
 
 ## Un problème, une idée ?
