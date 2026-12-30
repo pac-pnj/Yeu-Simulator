@@ -8,10 +8,10 @@ Le jeu se télécharge dans les [Releases](https://github.com/pac-pnj/Yeu-Simula
 
 | Ton ordinateur | Fichier | Taille |
 |---|---|---|
-| PC Windows avec une bonne carte graphique | Yeu_Simulator_V1_Windows.zip | 2,05 Go |
-| PC Windows courant ou portable | Yeu_Simulator_V1_Windows_Light.zip | 1,12 Go |
-| Mac avec une puce Pro ou Max | Yeu_Simulator_V1_Mac.zip | 2,07 Go |
-| MacBook Air et autres Mac | Yeu_Simulator_V1_Mac_Light.zip | 1,14 Go |
+| PC Windows avec une bonne carte graphique | Yeu_Simulator_V1_Windows.zip | 1,91 Go |
+| PC Windows courant ou portable | Yeu_Simulator_V1_Windows_Light.zip | 1,04 Go |
+| Mac avec une puce Pro ou Max | Yeu_Simulator_V1_Mac.zip | 1,93 Go |
+| MacBook Air et autres Mac | Yeu_Simulator_V1_Mac_Light.zip | 1,06 Go |
 
 Ne télécharge pas « Source code » : ce n'est pas le jeu.
 
