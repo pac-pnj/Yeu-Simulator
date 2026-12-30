@@ -2,6 +2,17 @@
 
 L'île d'Yeu à l'échelle 1:1, à explorer librement : à pied, à vélo, en voiture, à la voile, en avion, en hélicoptère. Jeu gratuit pour Windows et Mac, par Delta CO.
 
+## Bande-annonce
+
+[![Bande-annonce de Yeu Simulator](docs/trailer.jpg)](https://youtu.be/LfovTA5ePf0)
+
+![Yeu Simulator](docs/1.jpg)
+
+| | |
+|---|---|
+| ![](docs/2.jpg) | ![](docs/3.jpg) |
+| ![](docs/4.jpg) | ![](docs/5.jpg) |
+
 ## Télécharger
 
 Le jeu se télécharge dans les [Releases](https://github.com/pac-pnj/Yeu-Simulator/releases). Choisis le fichier qui correspond à ton ordinateur :
@@ -62,3 +73,5 @@ https://www.leetchi.com/c/aide-au-developpement-de-yeu-simulator-2924825858
 ## Licence
 
 Copyright © pac_dgl. Jeu gratuit, sans but commercial. Ce projet n'est pas open source : il est sous licence [PolyForm Strict 1.0.0](LICENSE.md).
+
+Les éléments d'autres auteurs gardent leur propre licence : [CREDITS.md](CREDITS.md) donne toutes les sources, [LICENCES_TIERCES.txt](LICENCES_TIERCES.txt) les textes entiers.
