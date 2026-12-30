@@ -15,6 +15,12 @@ Le jeu se télécharge dans les [Releases](https://github.com/pac-pnj/Yeu-Simula
 
 Ne télécharge pas « Source code » : ce n'est pas le jeu.
 
+## Optimisé pour la manette
+
+Le jeu est pensé d'abord pour la manette (Xbox, PlayStation ou compatible), avec **les mêmes touches que GTA 5**. Branche-la, elle marche tout de suite. Au clavier et à la souris aussi, ce sont les touches de GTA 5. Tu peux changer les boutons dans le menu « Manette ».
+
+*GTA 5 appartient à Rockstar Games. Yeu Simulator n'a aucun lien avec eux.*
+
 ## Appareils compatibles
 
 La version **Light**, c'est la même île avec moins d'habitants, moins de circulation et des images plus légères. La partie sauvée est la même.
