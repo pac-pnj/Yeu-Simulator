@@ -8,12 +8,30 @@ Le jeu se télécharge dans les [Releases](https://github.com/pac-pnj/Yeu-Simula
 
 | Ton ordinateur | Fichier | Taille |
 |---|---|---|
-| PC Windows avec une bonne carte graphique | Yeu_Simulator_V10_Windows.zip | 2,05 Go |
-| PC Windows courant ou portable | Yeu_Simulator_V10_Windows_Light.zip | 1,12 Go |
-| Mac avec une puce Pro ou Max | Yeu_Simulator_V10_Mac.zip | 2,07 Go |
-| MacBook Air et autres Mac | Yeu_Simulator_V10_Mac_Light.zip | 1,14 Go |
+| PC Windows avec une bonne carte graphique | Yeu_Simulator_V1_Windows.zip | 2,05 Go |
+| PC Windows courant ou portable | Yeu_Simulator_V1_Windows_Light.zip | 1,12 Go |
+| Mac avec une puce Pro ou Max | Yeu_Simulator_V1_Mac.zip | 2,07 Go |
+| MacBook Air et autres Mac | Yeu_Simulator_V1_Mac_Light.zip | 1,14 Go |
 
 Ne télécharge pas « Source code » : ce n'est pas le jeu.
+
+## Appareils compatibles
+
+La version **Light**, c'est la même île avec moins d'habitants, moins de circulation et des images plus légères. La partie sauvée est la même.
+
+| Ton appareil | Version | Qualité pour commencer |
+|---|---|---|
+| **MacBook Air** (M1 ou plus récent), sans ventilateur, 16 Go conseillés | **Light**, Mac | Légère |
+| Mac avec 8 Go de mémoire (puce M) | **Light**, Mac, en fermant les autres applications | Très légère |
+| MacBook Pro, iMac ou Mac mini avec une puce M simple (M1 à M5) | **Light**, Mac | Légère ou Normale |
+| Mac avec une puce **Pro** ou **Max**, Mac Studio | Complète, Mac | Haute |
+| Mac avec un processeur Intel | **Light**, Mac, sans garantie | Très légère |
+| PC portable récent sans carte graphique à part (Radeon 680M ou 780M, Intel Arc, Iris Xe) | **Light**, Windows | Très légère |
+| PC avec une GTX 1650, une RTX 2050 ou 3050, une RX 570 ou 6500 XT | **Light**, Windows | Légère ou Normale |
+| PC avec une RTX 3060 ou 4060, ou une RX 6600 XT | Complète, Windows | Haute |
+| PC avec une RTX 4070 ou une RX 7800 XT, ou mieux | Complète, Windows | Ultra |
+
+Il faut Windows 10 ou 11 (64 bits), ou macOS 11 ou plus récent. Une manette est conseillée. Pas compatibles : iPhone, iPad, Android, consoles, Chromebook. Ce tableau est une estimation, faite à partir de mesures sur un seul PC.
 
 ## Tutoriels vidéo
 
